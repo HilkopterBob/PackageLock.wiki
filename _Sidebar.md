@@ -16,10 +16,10 @@
 
 [home]: Home
 [apidocs]: API-Docs
-[auth_login]:authentication/login
-[agents]:agents/root
-[agents_reg]:agents/register
-[general_agents]:generic/agents
-[general_hosts]:generic/hosts
-[hosts]:hosts/root
-[hosts_reg]:hosts/register
+[auth_login]:login
+[agents]:get_agent_by_id
+[agents_reg]:register_agent
+[general_agents]:get_agents
+[general_hosts]:get_hosts
+[hosts]:get_host_by_agentid
+[hosts_reg]:register_host
