@@ -12,10 +12,10 @@
 |Hosts|[Get Host][hosts]|Get registered Host by AgentID|
 |Hosts|[Register Host][hosts_reg]|Registration of a new Host|
 
-[auth_login]: auth/login
-[agents]: agents/root
-[agents_reg]: agents/register
-[general_agents]: general/agents
-[general_hosts]: general/hosts
-[hosts]: hosts/root
-[hosts_reg]: hosts/register
+[auth_login]: wiki/auth/login
+[agents]: wiki/agents/root
+[agents_reg]: wiki/agents/register
+[general_agents]: wiki/general/agents
+[general_hosts]: wiki/general/hosts
+[hosts]: wiki/hosts/root
+[hosts_reg]: wiki/hosts/register
