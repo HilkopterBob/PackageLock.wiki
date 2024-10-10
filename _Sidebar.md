@@ -16,10 +16,10 @@
 
 [home]: https://github.com/HilkopterBob/PackageLock/wiki/Home
 [apidocs]: https://github.com/HilkopterBob/PackageLock/wiki/API-Docs
-[auth_login]: https://github.com/HilkopterBob/PackageLock/wiki/API/auth/login
-[agents]: https://github.com/HilkopterBob/PackageLock/wiki/API/agents/root
-[agents_reg]: https://github.com/HilkopterBob/PackageLock/wiki/API/agents/register
-[general_agents]: https://github.com/HilkopterBob/PackageLock/wiki/API/general/agents
-[general_hosts]: https://github.com/HilkopterBob/PackageLock/wiki/API/general/hosts
-[hosts]: https://github.com/HilkopterBob/PackageLock/wiki/API/hosts/root
-[hosts_reg]: https://github.com/HilkopterBob/PackageLock/wiki/API/hosts/register
+[auth_login]: https://github.com/HilkopterBob/PackageLock/wiki/auth/login
+[agents]: https://github.com/HilkopterBob/PackageLock/wiki/agents/root
+[agents_reg]: https://github.com/HilkopterBob/PackageLock/wiki/agents/register
+[general_agents]: https://github.com/HilkopterBob/PackageLock/wiki/general/agents
+[general_hosts]: https://github.com/HilkopterBob/PackageLock/wiki/general/hosts
+[hosts]: https://github.com/HilkopterBob/PackageLock/wiki/hosts/root
+[hosts_reg]: https://github.com/HilkopterBob/PackageLock/wiki/hosts/register
