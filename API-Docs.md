@@ -12,10 +12,10 @@
 |Hosts|[Get Host][hosts]|Get registered Host by AgentID|
 |Hosts|[Register Host][hosts_reg]|Registration of a new Host|
 
-[auth_login]: wiki/auth/login
-[agents]: wiki/agents/root
-[agents_reg]: wiki/agents/register
-[general_agents]: wiki/general/agents
-[general_hosts]: wiki/general/hosts
-[hosts]: wiki/hosts/root
-[hosts_reg]: wiki/hosts/register
+[auth_login]: https://github.com/HilkopterBob/PackageLock/wiki/auth/login
+[agents]: https://github.com/HilkopterBob/PackageLock/wiki/agents/root
+[agents_reg]: https://github.com/HilkopterBob/PackageLock/wiki/agents/register
+[general_agents]: https://github.com/HilkopterBob/PackageLock/wiki/general/agents
+[general_hosts]: https://github.com/HilkopterBob/PackageLock/wiki/general/hosts
+[hosts]: https://github.com/HilkopterBob/PackageLock/wiki/hosts/root
+[hosts_reg]: https://github.com/HilkopterBob/PackageLock/wiki/hosts/register
