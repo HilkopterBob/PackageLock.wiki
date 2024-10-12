@@ -25,13 +25,13 @@ No access token required.
 |...|...|...|...|
 
 ## Example Request
-
+```json
 {
   "HostID": "host123",
   "Hostname": "server01",
   "Location": "Data Center A"
 }
-
+```
 ## Response Body
 
 |Field|Type|Description|
