@@ -1,6 +1,6 @@
 # Get Registered Agent by ID
 
-return Information about a Agent by it's ID
+return Information about an Agent by it's ID
 
 > [!WARNING]
 > Sample Information - WIP
@@ -11,7 +11,7 @@ return Information about a Agent by it's ID
 
 ## Authorization
 
-Requires a [Access-Token][access-token]
+Requires an [Access-Token][access-token]
 
 [access-token]: access-token
 
