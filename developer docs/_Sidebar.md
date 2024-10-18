@@ -1,21 +1,14 @@
 # Navigation
 
 - [Home][home]
-
-[home]: Home
-
-- Dev-Home
-
-[dev-home]: Dev-Home
-
-- Getting Started
-
-[getting-started]: Getting-Started
-
-- Contributing
-
-[contributing]: Contributing
-
-- FAQ
-
-[faq]: FAQ
+- [Dev-Home][dev-home]
+- [Getting Started][getting-started]
+- [Contributing][contributing]
+- [FAQ][faq]
+- [Tracing][tracing]
+  [home]: Home
+  [dev-home]: Dev-Home
+  [getting-started]: Getting-Started
+  [contributing]: Contributing
+  [faq]: FAQ
+  [tracing]: tracing
