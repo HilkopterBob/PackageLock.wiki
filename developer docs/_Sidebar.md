@@ -5,10 +5,9 @@
 - [Getting Started][getting-started]
 - [Contributing][contributing]
 - [FAQ][faq]
-- [Tracing][tracing]
-  [home]: Home
-  [dev-home]: Dev-Home
-  [getting-started]: Getting-Started
-  [contributing]: Contributing
-  [faq]: FAQ
-  [tracing]: tracing
+
+[home]: Home
+[dev-home]: Dev-Home
+[getting-started]: Getting-Started
+[contributing]: Contributing
+[faq]: FAQ
